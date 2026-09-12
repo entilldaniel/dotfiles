@@ -144,6 +144,7 @@ properties.
   (global-set-key [remap dabbrev-expand] 'hippie-expand)
 
   (put 'narrow-to-region 'disabled nil)
+
 #+end_src
 
 ** Assume left to right
@@ -226,7 +227,10 @@ Using the classic remember package I can store quick notes in the remember buffe
   (use-package ef-themes)
   (load-theme 'ef-cherie)
 #+end_src
-
+*** DOOM Mode Line
+#+begin_src emacs-lisp
+  (doom-modeline-mode)
+#+end_src
 *** Spacious padding
 Add padding around emacs windows
 #+begin_src emacs-lisp
@@ -257,7 +261,7 @@ Set the font and enable font ligatures.
     (setq fontaine-presets
           '((tight
              :default-family "JetBrains Mono Thin"
-             :default-height 100
+             :default-height 80
              :fixed-pitch-family "JetBrains Mono Thin"
              :variable-pitch-family "Iosevka"
              :italic-family "JetBrains Mono"
@@ -416,7 +420,6 @@ commands and visualize them.
   (global-set-key (kbd "<f2>") 'transient-scale-text)
 #+end_src
 
-
 ** Helper Packages
 
 *** Diminish
@@ -483,7 +486,6 @@ Visualize the emacs undo tree and navigate through it.
     :config 
     (setq undo-tree-history-directory-alist '(("." . "~/.config/emacs/undo"))))
 #+end_src
-
 
 ** Vertico, Consult, Orderless, Marginalia and Corfu
 
@@ -816,7 +818,7 @@ documentation:  https://www.gnu.org/software/emacs/manual/html_node/erc/Keystrok
 
   (defun df/org-family-capture-heading ()
     (goto-char (org-find-exact-headline-in-buffer
-  			  (completing-read "Which heading? " '("Otis" "Sofia" "Daniel" "Familj") nil t)))
+  			  (completing-read "Which heading? " '("Otis" "Milo" "Sofia" "Daniel" "Familj") nil t)))
     (end-of-line))
 
   (setq org-capture-templates
@@ -999,7 +1001,6 @@ apparently
       (keymap-local-set "RET" #'eglot-open-link)))
 
 #+end_src
-
 
 ** Tools
 #+begin_src emacs-lisp

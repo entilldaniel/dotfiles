@@ -172,6 +172,8 @@
 (use-package ef-themes)
 (load-theme 'ef-cherie)
 
+(doom-modeline-mode)
+
 (use-package spacious-padding
   :config
   (setq spacious-padding-subtle-mode-line
@@ -190,7 +192,7 @@
   (setq fontaine-presets
         '((tight
            :default-family "JetBrains Mono Thin"
-           :default-height 100
+           :default-height 80
            :fixed-pitch-family "JetBrains Mono Thin"
            :variable-pitch-family "Iosevka"
            :italic-family "JetBrains Mono"
@@ -605,7 +607,7 @@
 
 (defun df/org-family-capture-heading ()
   (goto-char (org-find-exact-headline-in-buffer
-			  (completing-read "Which heading? " '("Otis" "Sofia" "Daniel" "Familj") nil t)))
+			  (completing-read "Which heading? " '("Otis" "Milo" "Sofia" "Daniel" "Familj") nil t)))
   (end-of-line))
 
 (setq org-capture-templates

@@ -3,3 +3,4 @@ shared/.config/emacs/custom.el
 
 archies/.config/tmux
 shared/.config/autorandr
+shared/.config/emacs/secrets/*

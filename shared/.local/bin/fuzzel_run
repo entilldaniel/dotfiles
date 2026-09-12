@@ -72,7 +72,7 @@ else
 				;;
       		-l|--logout)
 				case "$(echo -e ' Shutdown\n󰜉 Reboot\n󰿅 Logout\n Lock' | fuzzel --hide-prompt --minimal-lines --dmenu --width 11 --selection-radius=6)" in
-					*Lock) swaylock -f -c 000000;;
+					*Lock) ~/.local/bin/lock-screen;;
 					*Reboot) systemctl reboot ;;
 					*Shutdown) systemctl -i poweroff ;;
 					*Logout)  swaymsg exit ;;
